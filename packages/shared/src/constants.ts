@@ -1,4 +1,4 @@
-import { Card } from "./index";
+import { Card } from "./types";
 
 export const MVP_CARDS: Record<string, Card> = {
   "buff-plus-2": {

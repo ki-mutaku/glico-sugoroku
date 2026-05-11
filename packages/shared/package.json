@@ -1,6 +1,12 @@
 {
   "name": "@my-glico-game/shared",
   "version": "1.0.0",
-  "main": "./index.ts",
-  "types": "./index.ts"
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "vitest"
+  },
+  "types": "./index.ts",
+  "devDependencies": {
+    "vitest": "^4.1.5"
+  }
 }
