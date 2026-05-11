@@ -1,3 +1,3 @@
 export * from "./types";
 export * from "./constants";
-export * from "./logic";
+export * from "./rps_logic";
